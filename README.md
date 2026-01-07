@@ -64,6 +64,8 @@ This project addresses the problem by:
 
 ## 📂 Project Structure
 ```text
-├── mobile_robot_simulation.m
+├── Markov Chain–Based Robot Movement in Uncertain Terrain.pdf
+├── mathematics for intelligent system iii  x  introduction to robotics.pdf
 ├── misxir.m
+├── mobile_robot_simulation.m
 ├── README.md
